@@ -1,7 +1,6 @@
 # project-Architechre
 
-
-![CI/CD pipeline flow](cicd-flow.gif)
+<img width="1200" height="638" alt="2ffd93df-637a-4661-874b-1b97b88a9aba" src="https://github.com/user-attachments/assets/c89b7b4f-0222-45d3-a36a-2b26c91ee681" />
 
 
 

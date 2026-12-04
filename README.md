@@ -1,7 +1,8 @@
 # project-Architechre
 
 
-<img width="3200" height="1700" alt="image" src="https://github.com/user-attachments/assets/01e0a7af-af98-41ea-8ee4-629a01bcd6d9" />
+<img width="1200" height="638" alt="image" src="https://github.com/user-attachments/assets/e6fd7783-9785-4b63-bbb9-7b0996ed2c92" />
+
 
 
 

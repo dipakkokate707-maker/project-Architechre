@@ -60,3 +60,21 @@ ArgoCD deploys it to EKS.
 Prometheus and Grafana monitor it, and Mail sends the pipeline result.
 
 
+
+
+## Security Group Inbound Ports
+
+| Port | Type | Use case |
+|---|---|---|
+| 22 | SSH | Log in to servers and connect Jenkins Master to Worker |
+| 25 | SMTP | Email transfer between mail servers (not needed in this project) |
+| 80 | HTTP | Normal web traffic |
+| 443 | HTTPS | Secure web traffic |
+| 465 | SMTPS | Secure email; Jenkins uses it outbound to send notifications |
+| 6379 | Custom TCP | Redis cache |
+| 6443 | Custom TCP | Kubernetes API server (self-managed kubeadm cluster) |
+| 3000-10000 | Custom TCP | Application ports, such as Grafana 3000, frontend 5173 (Docker Compose), Jenkins 8080, SonarQube 9000 |
+| 30000-32767 | Custom TCP | Kubernetes NodePort services, such as frontend 31000 and backend 31100 |
+
+> **Security note:** This table lists the ports in the reference setup. Open only the ones you need, and do not allow `0.0.0.0/0` (the whole internet). Restrict the source to your own IP or security group.
+
